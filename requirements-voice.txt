@@ -1,0 +1,4 @@
+-r requirements.txt
+azure-cognitiveservices-speech==1.45.0
+SpeechRecognition==3.14.3
+PyAudio==0.2.14

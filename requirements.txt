@@ -1,9 +1,3 @@
-kivy
-openai
-together
-azure-cognitiveservices-speech
-SpeechRecognition
-pyaudio
-langchain
-upstash-redis
-python-dotenv 
+Kivy==2.3.1
+httpx==0.28.1
+python-dotenv==1.1.1
